@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "totalSolved": 642,
+    "totalSolved": 644,
     "easy": 311,
-    "medium": 250,
-    "hard": 81,
+    "medium": 251,
+    "hard": 82,
     "acceptanceRate": "85.93%",
     "maxStreak": "141-day max streak",
     "rankingHighlight": "Top 0.8% / Beats 99.21% in Java"
@@ -11,5 +11,5 @@
   "github": {
     "publicRepos": 15
   },
-  "updatedAt": "2026-11-28T06:58:05.447Z"
+  "updatedAt": "2026-11-29T06:26:09.603Z"
 }
