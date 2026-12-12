@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "totalSolved": 661,
+    "totalSolved": 662,
     "easy": 311,
-    "medium": 265,
+    "medium": 266,
     "hard": 85,
     "acceptanceRate": "85.93%",
     "maxStreak": "141-day max streak",
@@ -11,5 +11,5 @@
   "github": {
     "publicRepos": 15
   },
-  "updatedAt": "2026-12-11T14:15:49.588Z"
+  "updatedAt": "2026-12-12T14:08:39.645Z"
 }
