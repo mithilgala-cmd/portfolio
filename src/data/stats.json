@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "totalSolved": 674,
-    "easy": 313,
+    "totalSolved": 675,
+    "easy": 314,
     "medium": 272,
     "hard": 89,
     "acceptanceRate": "85.93%",
@@ -11,5 +11,5 @@
   "github": {
     "publicRepos": 15
   },
-  "updatedAt": "2026-12-26T05:08:51.532Z"
+  "updatedAt": "2026-12-27T04:55:43.770Z"
 }
